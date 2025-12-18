@@ -1,0 +1,52 @@
+body {
+    font-family: Times New Roman, sans-serif;
+    background-color: #F8FFF;
+    margin: 10;
+}
+
+/* Header */
+.site-header {
+    background-color: 7FFFD4;
+    padding: 10px;
+    Color: LightBlue;
+}
+
+.site-header h1 {
+    font-size: 41px;
+}
+
+/* Main content */
+.content {
+    padding: 41px;
+}
+
+/* Sections */
+.section {
+    background-color: HoneyDew;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+/* Headings */
+h2 {
+    font-size: 18px;
+}
+
+/* List */
+.basic-list {
+    margin-left: 2px;
+}
+
+/* Image */
+.content-image {
+    width: 300px;
+    display: block;
+    margin: 10px 0;
+}
+
+/* Footer */
+.site-footer {
+    background-color: lightBlue;
+    padding: 10px;
+    text-align: center;
+}
